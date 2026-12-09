@@ -35,7 +35,7 @@ public class Ejemplo02 {
             salida = entrada.nextLine();
             if (salida.equals("s") || salida.equals("si")) { // f
                 bandera = false;
-            }else {
+            } else {
                 if (salida.equals("y") || salida.equals("yes"));
                 bandera = false;
             }
@@ -43,4 +43,9 @@ public class Ejemplo02 {
 
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
     }
+    /*
+    Lo que hice fue aplicar un or(||) para la respuesta en español, luego 
+    apliqué un else para las respuestas en ingles, e igualmente contienen 
+    un or(||)
+    */
 }
