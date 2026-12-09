@@ -27,6 +27,9 @@ public class Ejemplo03 {
             System.out.println("Ingrese calificaciones");
             nota = entrada.nextDouble();
             
+            cadenaFinal = String.format("%s%s\n", cadenaFinal, nota);
+            sumaNotas = sumaNotas + nota;
+            
             
             System.out.println("Ingrese (-111) si desea salir del ciclo ");
             salida = entrada.nextInt();
@@ -38,6 +41,10 @@ public class Ejemplo03 {
         } while (bandera); // (bandera==true)
         
         
-        System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
+        System.out.printf("Listado de Notas\n%s\nSuma de las notas:"
+                + " %.2f\n", cadenaFinal , sumaNotas);
     }
+    /*
+    
+    */
 }
