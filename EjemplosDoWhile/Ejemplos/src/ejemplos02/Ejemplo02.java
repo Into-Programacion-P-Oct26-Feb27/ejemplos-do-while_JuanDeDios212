@@ -33,11 +33,13 @@ public class Ejemplo02 {
 
             System.out.println("Ingrese (s) si desea salir del ciclo ");
             salida = entrada.nextLine();
-
-            
-            
-
-        } while (bandera); // (bandera==true)
+            if (salida.equals("s") || salida.equals("si")) { // f
+                bandera = false;
+            }else {
+                if (salida.equals("y") || salida.equals("yes"));
+                bandera = false;
+            }
+        } while (bandera == true); // (bandera==true)
 
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
     }

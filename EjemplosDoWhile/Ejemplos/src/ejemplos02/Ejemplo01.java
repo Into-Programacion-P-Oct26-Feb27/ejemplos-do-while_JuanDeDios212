@@ -26,11 +26,23 @@ public class Ejemplo01 {
     public static void main(String[] args) {
         int contador = 1;
         int suma = 0;
+        String informe = "";
         do {
-        
-            contador = contador + 1;
-        } while (contador <= 10); 
-        System.out.printf("%d\n", suma);
-    }
+            // informe = String.format("%d\n" , contador);
+            // informe = String.format("%s%d\n", informe, contador);
 
+            contador = contador + 1;
+            suma = suma + contador;
+
+        } while (contador <= 10);
+        System.out.printf("%s", informe);
+        System.out.printf("\nLa suma es: %d\n", suma);
+    }
+    /*
+    1)Si se ejecuta la linea 31 el valor que obitene contador con cada ciclo
+    reemplaza al valor anterior y nunca se guarda
+    
+    2)Si se ejecuta la linea 32 los valores anterirores se van guardando a 
+    medida que van avanzando los ciclos
+     */
 }
